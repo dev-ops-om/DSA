@@ -147,6 +147,7 @@ SolvedProblems/
 | [0048-rotate-image](https://github.com/dev-ops-om/DSA/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/dev-ops-om/DSA/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/dev-ops-om/DSA/tree/master/0073-set-matrix-zeroes) |
+| [0078-subsets](https://github.com/dev-ops-om/DSA/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/dev-ops-om/DSA/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/dev-ops-om/DSA/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/dev-ops-om/DSA/tree/master/0119-pascals-triangle-ii) |
@@ -316,6 +317,7 @@ SolvedProblems/
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/dev-ops-om/DSA/tree/master/0078-subsets) |
 | [0268-missing-number](https://github.com/dev-ops-om/DSA/tree/master/0268-missing-number) |
 ## Divide and Conquer
 |  |
@@ -338,4 +340,8 @@ SolvedProblems/
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/dev-ops-om/DSA/tree/master/0509-fibonacci-number) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/dev-ops-om/DSA/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
