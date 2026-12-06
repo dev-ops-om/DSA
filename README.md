@@ -144,6 +144,7 @@ SolvedProblems/
 | [0015-3sum](https://github.com/dev-ops-om/DSA/tree/master/0015-3sum) |
 | [0031-next-permutation](https://github.com/dev-ops-om/DSA/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/dev-ops-om/DSA/tree/master/0042-trapping-rain-water) |
+| [0046-permutations](https://github.com/dev-ops-om/DSA/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/dev-ops-om/DSA/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/dev-ops-om/DSA/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/dev-ops-om/DSA/tree/master/0073-set-matrix-zeroes) |
@@ -345,6 +346,7 @@ SolvedProblems/
 ## Backtracking
 |  |
 | ------- |
+| [0046-permutations](https://github.com/dev-ops-om/DSA/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/dev-ops-om/DSA/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/dev-ops-om/DSA/tree/master/0090-subsets-ii) |
 <!---LeetCode Topics End-->
