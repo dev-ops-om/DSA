@@ -1,31 +1,27 @@
 class Solution {
 
     private:
-    void getPermutation(vector<int>&nums,vector<int>&current,vector<vector<int>>&result,vector<bool>&used){
-        if(current.size()==nums.size()){
-            result.push_back(current);
+    void getPermutation(vector<int>&nums,vector<vector<int>>&result,int index){
+        if(index==nums.size()){
+            result.push_back(nums);
             return;
         }
-        for(int i=0;i<nums.size();i++){
-            if(used[i]){
-                continue;
-        }
-        used[i]=true;
-        current.push_back(nums[i]);
+       
+       for(int i=index;i<nums.size();i++){
+        swap(nums[i],nums[index]);
+        getPermutation(nums,result,index+1);
 
-       getPermutation(nums,current,result,used);
+        swap(nums[i],nums[index]);
 
-        current.pop_back();
-        used[i]=false;
-    }
+       }
     }
 public:
     vector<vector<int>> permute(vector<int>& nums) {
         vector<vector<int>> result;
         vector<int> current;
-        vector<bool> used(nums.size(), false);
+      int index=0;
         
-        getPermutation(nums, current,result,used);
+        getPermutation(nums,result,index);
         return result;
     }
 };
