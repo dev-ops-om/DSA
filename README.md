@@ -147,6 +147,7 @@ SolvedProblems/
 | [0046-permutations](https://github.com/dev-ops-om/DSA/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/dev-ops-om/DSA/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/dev-ops-om/DSA/tree/master/0049-group-anagrams) |
+| [0051-n-queens](https://github.com/dev-ops-om/DSA/tree/master/0051-n-queens) |
 | [0073-set-matrix-zeroes](https://github.com/dev-ops-om/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0078-subsets](https://github.com/dev-ops-om/DSA/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/dev-ops-om/DSA/tree/master/0088-merge-sorted-array) |
@@ -347,6 +348,11 @@ SolvedProblems/
 |  |
 | ------- |
 | [0046-permutations](https://github.com/dev-ops-om/DSA/tree/master/0046-permutations) |
+| [0051-n-queens](https://github.com/dev-ops-om/DSA/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/dev-ops-om/DSA/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/dev-ops-om/DSA/tree/master/0090-subsets-ii) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/dev-ops-om/DSA/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
