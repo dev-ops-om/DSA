@@ -143,6 +143,7 @@ SolvedProblems/
 | [0014-longest-common-prefix](https://github.com/dev-ops-om/DSA/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/dev-ops-om/DSA/tree/master/0015-3sum) |
 | [0031-next-permutation](https://github.com/dev-ops-om/DSA/tree/master/0031-next-permutation) |
+| [0037-sudoku-solver](https://github.com/dev-ops-om/DSA/tree/master/0037-sudoku-solver) |
 | [0042-trapping-rain-water](https://github.com/dev-ops-om/DSA/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/dev-ops-om/DSA/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/dev-ops-om/DSA/tree/master/0048-rotate-image) |
@@ -176,6 +177,7 @@ SolvedProblems/
 | [0012-integer-to-roman](https://github.com/dev-ops-om/DSA/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/dev-ops-om/DSA/tree/master/0013-roman-to-integer) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/dev-ops-om/DSA/tree/master/0030-substring-with-concatenation-of-all-words) |
+| [0037-sudoku-solver](https://github.com/dev-ops-om/DSA/tree/master/0037-sudoku-solver) |
 | [0049-group-anagrams](https://github.com/dev-ops-om/DSA/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/dev-ops-om/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0076-minimum-window-substring](https://github.com/dev-ops-om/DSA/tree/master/0076-minimum-window-substring) |
@@ -334,6 +336,7 @@ SolvedProblems/
 ## Matrix
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/dev-ops-om/DSA/tree/master/0037-sudoku-solver) |
 | [0048-rotate-image](https://github.com/dev-ops-om/DSA/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/dev-ops-om/DSA/tree/master/0073-set-matrix-zeroes) |
 ## Linked List
@@ -347,6 +350,7 @@ SolvedProblems/
 ## Backtracking
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/dev-ops-om/DSA/tree/master/0037-sudoku-solver) |
 | [0046-permutations](https://github.com/dev-ops-om/DSA/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/dev-ops-om/DSA/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/dev-ops-om/DSA/tree/master/0078-subsets) |
@@ -354,5 +358,10 @@ SolvedProblems/
 ## Algorithm X
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/dev-ops-om/DSA/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/dev-ops-om/DSA/tree/master/0051-n-queens) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/dev-ops-om/DSA/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
