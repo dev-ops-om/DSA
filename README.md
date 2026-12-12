@@ -48,6 +48,7 @@ SolvedProblems/
 | [0049-group-anagrams](https://github.com/dev-ops-om/DSA/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/dev-ops-om/DSA/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/dev-ops-om/DSA/tree/master/0125-valid-palindrome) |
+| [0131-palindrome-partitioning](https://github.com/dev-ops-om/DSA/tree/master/0131-palindrome-partitioning) |
 | [0151-reverse-words-in-a-string](https://github.com/dev-ops-om/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/dev-ops-om/DSA/tree/master/0205-isomorphic-strings) |
 | [0214-shortest-palindrome](https://github.com/dev-ops-om/DSA/tree/master/0214-shortest-palindrome) |
@@ -294,6 +295,7 @@ SolvedProblems/
 | [0042-trapping-rain-water](https://github.com/dev-ops-om/DSA/tree/master/0042-trapping-rain-water) |
 | [0118-pascals-triangle](https://github.com/dev-ops-om/DSA/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/dev-ops-om/DSA/tree/master/0119-pascals-triangle-ii) |
+| [0131-palindrome-partitioning](https://github.com/dev-ops-om/DSA/tree/master/0131-palindrome-partitioning) |
 | [0152-maximum-product-subarray](https://github.com/dev-ops-om/DSA/tree/master/0152-maximum-product-subarray) |
 | [0392-is-subsequence](https://github.com/dev-ops-om/DSA/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/dev-ops-om/DSA/tree/master/0509-fibonacci-number) |
@@ -357,6 +359,7 @@ SolvedProblems/
 | [0051-n-queens](https://github.com/dev-ops-om/DSA/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/dev-ops-om/DSA/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/dev-ops-om/DSA/tree/master/0090-subsets-ii) |
+| [0131-palindrome-partitioning](https://github.com/dev-ops-om/DSA/tree/master/0131-palindrome-partitioning) |
 ## Algorithm X
 |  |
 | ------- |
