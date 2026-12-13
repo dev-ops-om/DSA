@@ -164,6 +164,7 @@ SolvedProblems/
 | [0485-max-consecutive-ones](https://github.com/dev-ops-om/DSA/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/dev-ops-om/DSA/tree/master/0704-binary-search) |
 | [0890-find-and-replace-pattern](https://github.com/dev-ops-om/DSA/tree/master/0890-find-and-replace-pattern) |
+| [0912-sort-an-array](https://github.com/dev-ops-om/DSA/tree/master/0912-sort-an-array) |
 | [0992-subarrays-with-k-different-integers](https://github.com/dev-ops-om/DSA/tree/master/0992-subarrays-with-k-different-integers) |
 | [1673-find-the-most-competitive-subsequence](https://github.com/dev-ops-om/DSA/tree/master/1673-find-the-most-competitive-subsequence) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/dev-ops-om/DSA/tree/master/1838-frequency-of-the-most-frequent-element) |
@@ -214,6 +215,7 @@ SolvedProblems/
 | [0242-valid-anagram](https://github.com/dev-ops-om/DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/dev-ops-om/DSA/tree/master/0268-missing-number) |
 | [0451-sort-characters-by-frequency](https://github.com/dev-ops-om/DSA/tree/master/0451-sort-characters-by-frequency) |
+| [0912-sort-an-array](https://github.com/dev-ops-om/DSA/tree/master/0912-sort-an-array) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/dev-ops-om/DSA/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1859-sorting-the-sentence](https://github.com/dev-ops-om/DSA/tree/master/1859-sorting-the-sentence) |
 | [2785-sort-vowels-in-a-string](https://github.com/dev-ops-om/DSA/tree/master/2785-sort-vowels-in-a-string) |
@@ -221,10 +223,12 @@ SolvedProblems/
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/dev-ops-om/DSA/tree/master/0451-sort-characters-by-frequency) |
+| [0912-sort-an-array](https://github.com/dev-ops-om/DSA/tree/master/0912-sort-an-array) |
 ## Bucket Sort
 |  |
 | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/dev-ops-om/DSA/tree/master/0451-sort-characters-by-frequency) |
+| [0912-sort-an-array](https://github.com/dev-ops-om/DSA/tree/master/0912-sort-an-array) |
 ## Counting
 |  |
 | ------- |
@@ -332,6 +336,7 @@ SolvedProblems/
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/dev-ops-om/DSA/tree/master/0169-majority-element) |
+| [0912-sort-an-array](https://github.com/dev-ops-om/DSA/tree/master/0912-sort-an-array) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -369,4 +374,16 @@ SolvedProblems/
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/dev-ops-om/DSA/tree/master/0037-sudoku-solver) |
+## Merge Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/dev-ops-om/DSA/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/dev-ops-om/DSA/tree/master/0912-sort-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/dev-ops-om/DSA/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->
