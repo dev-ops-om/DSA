@@ -169,6 +169,7 @@ SolvedProblems/
 | [1673-find-the-most-competitive-subsequence](https://github.com/dev-ops-om/DSA/tree/master/1673-find-the-most-competitive-subsequence) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/dev-ops-om/DSA/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/dev-ops-om/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2596-check-knight-tour-configuration](https://github.com/dev-ops-om/DSA/tree/master/2596-check-knight-tour-configuration) |
 ## Trie
 |  |
 | ------- |
@@ -252,6 +253,7 @@ SolvedProblems/
 | [0415-add-strings](https://github.com/dev-ops-om/DSA/tree/master/0415-add-strings) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/dev-ops-om/DSA/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/dev-ops-om/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2596-check-knight-tour-configuration](https://github.com/dev-ops-om/DSA/tree/master/2596-check-knight-tour-configuration) |
 ## Bubble Sort
 |  |
 | ------- |
@@ -347,6 +349,7 @@ SolvedProblems/
 | [0037-sudoku-solver](https://github.com/dev-ops-om/DSA/tree/master/0037-sudoku-solver) |
 | [0048-rotate-image](https://github.com/dev-ops-om/DSA/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/dev-ops-om/DSA/tree/master/0073-set-matrix-zeroes) |
+| [2596-check-knight-tour-configuration](https://github.com/dev-ops-om/DSA/tree/master/2596-check-knight-tour-configuration) |
 ## Linked List
 |  |
 | ------- |
@@ -386,4 +389,12 @@ SolvedProblems/
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/dev-ops-om/DSA/tree/master/0912-sort-an-array) |
+## Depth-First Search
+|  |
+| ------- |
+| [2596-check-knight-tour-configuration](https://github.com/dev-ops-om/DSA/tree/master/2596-check-knight-tour-configuration) |
+## Breadth-First Search
+|  |
+| ------- |
+| [2596-check-knight-tour-configuration](https://github.com/dev-ops-om/DSA/tree/master/2596-check-knight-tour-configuration) |
 <!---LeetCode Topics End-->
