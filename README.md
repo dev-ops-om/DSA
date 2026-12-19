@@ -147,6 +147,7 @@ SolvedProblems/
 | [0031-next-permutation](https://github.com/dev-ops-om/DSA/tree/master/0031-next-permutation) |
 | [0037-sudoku-solver](https://github.com/dev-ops-om/DSA/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/dev-ops-om/DSA/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/dev-ops-om/DSA/tree/master/0040-combination-sum-ii) |
 | [0042-trapping-rain-water](https://github.com/dev-ops-om/DSA/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/dev-ops-om/DSA/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/dev-ops-om/DSA/tree/master/0048-rotate-image) |
@@ -366,6 +367,7 @@ SolvedProblems/
 | [0022-generate-parentheses](https://github.com/dev-ops-om/DSA/tree/master/0022-generate-parentheses) |
 | [0037-sudoku-solver](https://github.com/dev-ops-om/DSA/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/dev-ops-om/DSA/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/dev-ops-om/DSA/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/dev-ops-om/DSA/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/dev-ops-om/DSA/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/dev-ops-om/DSA/tree/master/0078-subsets) |
