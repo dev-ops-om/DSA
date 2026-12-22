@@ -124,6 +124,7 @@ SolvedProblems/
 | [0012-integer-to-roman](https://github.com/dev-ops-om/DSA/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/dev-ops-om/DSA/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/dev-ops-om/DSA/tree/master/0048-rotate-image) |
+| [0050-powx-n](https://github.com/dev-ops-om/DSA/tree/master/0050-powx-n) |
 | [0227-basic-calculator-ii](https://github.com/dev-ops-om/DSA/tree/master/0227-basic-calculator-ii) |
 | [0268-missing-number](https://github.com/dev-ops-om/DSA/tree/master/0268-missing-number) |
 | [0415-add-strings](https://github.com/dev-ops-om/DSA/tree/master/0415-add-strings) |
@@ -312,6 +313,7 @@ SolvedProblems/
 ## Recursion
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/dev-ops-om/DSA/tree/master/0050-powx-n) |
 | [0394-decode-string](https://github.com/dev-ops-om/DSA/tree/master/0394-decode-string) |
 | [0509-fibonacci-number](https://github.com/dev-ops-om/DSA/tree/master/0509-fibonacci-number) |
 ## Monotonic Stack
