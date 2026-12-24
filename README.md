@@ -162,6 +162,7 @@ SolvedProblems/
 | [0119-pascals-triangle-ii](https://github.com/dev-ops-om/DSA/tree/master/0119-pascals-triangle-ii) |
 | [0152-maximum-product-subarray](https://github.com/dev-ops-om/DSA/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/dev-ops-om/DSA/tree/master/0169-majority-element) |
+| [0216-combination-sum-iii](https://github.com/dev-ops-om/DSA/tree/master/0216-combination-sum-iii) |
 | [0268-missing-number](https://github.com/dev-ops-om/DSA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/dev-ops-om/DSA/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/dev-ops-om/DSA/tree/master/0485-max-consecutive-ones) |
@@ -375,6 +376,7 @@ SolvedProblems/
 | [0078-subsets](https://github.com/dev-ops-om/DSA/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/dev-ops-om/DSA/tree/master/0090-subsets-ii) |
 | [0131-palindrome-partitioning](https://github.com/dev-ops-om/DSA/tree/master/0131-palindrome-partitioning) |
+| [0216-combination-sum-iii](https://github.com/dev-ops-om/DSA/tree/master/0216-combination-sum-iii) |
 ## Algorithm X
 |  |
 | ------- |
