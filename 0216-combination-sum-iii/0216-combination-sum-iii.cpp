@@ -1,6 +1,6 @@
 class Solution {
     private:
-    void helper(int k,int n,vector<int>&current,vector<vector<int>>&ans,int value){
+    void helper(int k,int n,vector<int>&current,vector<vector<int>>&ans,int i){
 if(k==0){
     if(n==0){
   ans.push_back(current);
@@ -12,16 +12,16 @@ if(k==0){
   
 }
 
-  if(value>9 || n<0||k<0){
+  if(i>9 || n<0||k<0){
                 return;
             }
-        for(int i=value;i<=9;i++){
+       
             current.push_back(i);
             helper(k-1,n-i,current,ans,i+1);
 
             current.pop_back();
-         
-        }
+              helper(k,n,current,ans,i+1);
+        
     }
 
 public:
