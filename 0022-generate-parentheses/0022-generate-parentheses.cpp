@@ -1,28 +1,56 @@
 class Solution {
-public:
-void parenth(int n,int left,int right,vector<string>&ans,string &temp){
-    if(left+right==2*n){
-        ans.push_back(temp);
-        return;
+    private:
+    bool valid(string s) {
+        int top = -1;
 
+        for (int i = 0; i < s.size(); i++) {
+            char ch = s[i];
+
+            if (ch == '(' || ch == '{' || ch == '[') {
+                s[++top] = ch;
+            }
+            else {
+                if (top == -1) return false;
+
+                if ((ch == ')' && s[top] == '(') ||
+                    (ch == '}' && s[top] == '{') ||
+                    (ch == ']' && s[top] == '[')) {
+                    top--;
+                }
+                else {
+                    return false;
+                }
+            }
+        }
+
+        return top == -1;
     }
-    //left parenth
-    if(left<n){
-        temp.push_back('(');
-        parenth(n,left+1,right,ans,temp);
-        temp.pop_back();
+    void helper(int n, string&ans,vector<string>&result){
+        if(ans.size()==2*n){
+            if(valid(ans)){
+                result.push_back(ans);
+                return;
+            }
+            else
+            return;
+        }
+        if(ans.size()>2*n){
+            return;
+        }
+
+ans+='(';
+helper(n,ans,result);
+
+ans.pop_back();
+ans=ans+')';
+helper(n,ans,result);
+ans.pop_back();
     }
-    //right parenth
-    if(right<left){
-        temp.push_back(')');
-        parenth(n,left,right+1,ans,temp);
-        temp.pop_back();
-    }
-}
+public:
     vector<string> generateParenthesis(int n) {
-   vector<string>ans;
-   string temp;
-   parenth(n,0,0,ans,temp);
-   return ans;
+        string ans="";
+        vector<string>result;
+        helper(n,ans,result);
+        return result;
     }
 };
