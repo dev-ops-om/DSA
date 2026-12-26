@@ -1,49 +1,32 @@
 class Solution {
     private:
- bool valid(string s) {
-    int count = 0;
-
-    for (char ch : s) {
-        if (ch == '(') {
-            count++;
-        }
-        else {
-            count--;
-        }
-
-        if (count < 0) {
-            return false;
-        }
-    }
-
-    return count == 0;
-}
-    void helper(int n, string&ans,vector<string>&result){
+    void helper(int n, string&ans,vector<string>&result,int left,int right){
         if(ans.size()==2*n){
-            if(valid(ans)){
+            
                 result.push_back(ans);
                 return;
-            }
-            else
-            return;
         }
+        
         if(ans.size()>2*n){
             return;
         }
-
-ans+='(';
-helper(n,ans,result);
-
+if(left<n){
+    ans+='(';
+helper(n,ans,result,left+1,right);
 ans.pop_back();
+}
+
+if(right<left){
 ans=ans+')';
-helper(n,ans,result);
+helper(n,ans,result,left,right+1);
 ans.pop_back();
+}
     }
 public:
     vector<string> generateParenthesis(int n) {
         string ans="";
         vector<string>result;
-        helper(n,ans,result);
+        helper(n,ans,result,0,0);
         return result;
     }
 };
