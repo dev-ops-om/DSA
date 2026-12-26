@@ -130,6 +130,7 @@ SolvedProblems/
 | [0415-add-strings](https://github.com/dev-ops-om/DSA/tree/master/0415-add-strings) |
 | [0509-fibonacci-number](https://github.com/dev-ops-om/DSA/tree/master/0509-fibonacci-number) |
 | [1903-largest-odd-number-in-string](https://github.com/dev-ops-om/DSA/tree/master/1903-largest-odd-number-in-string) |
+| [1922-count-good-numbers](https://github.com/dev-ops-om/DSA/tree/master/1922-count-good-numbers) |
 ## Greedy
 |  |
 | ------- |
@@ -317,6 +318,7 @@ SolvedProblems/
 | [0050-powx-n](https://github.com/dev-ops-om/DSA/tree/master/0050-powx-n) |
 | [0394-decode-string](https://github.com/dev-ops-om/DSA/tree/master/0394-decode-string) |
 | [0509-fibonacci-number](https://github.com/dev-ops-om/DSA/tree/master/0509-fibonacci-number) |
+| [1922-count-good-numbers](https://github.com/dev-ops-om/DSA/tree/master/1922-count-good-numbers) |
 ## Monotonic Stack
 |  |
 | ------- |
