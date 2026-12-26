@@ -1,30 +1,23 @@
 class Solution {
     private:
-    bool valid(string s) {
-        int top = -1;
+ bool valid(string s) {
+    int count = 0;
 
-        for (int i = 0; i < s.size(); i++) {
-            char ch = s[i];
-
-            if (ch == '(' || ch == '{' || ch == '[') {
-                s[++top] = ch;
-            }
-            else {
-                if (top == -1) return false;
-
-                if ((ch == ')' && s[top] == '(') ||
-                    (ch == '}' && s[top] == '{') ||
-                    (ch == ']' && s[top] == '[')) {
-                    top--;
-                }
-                else {
-                    return false;
-                }
-            }
+    for (char ch : s) {
+        if (ch == '(') {
+            count++;
+        }
+        else {
+            count--;
         }
 
-        return top == -1;
+        if (count < 0) {
+            return false;
+        }
     }
+
+    return count == 0;
+}
     void helper(int n, string&ans,vector<string>&result){
         if(ans.size()==2*n){
             if(valid(ans)){
