@@ -1,7 +1,7 @@
 class Solution {
   private:
     void helper(vector<vector<int>> &maze, int row, int col, int n,
-                vector<string> &ans, string &path) {
+                vector<string> &ans, string path) {
       if (row < 0 || col < 0 || row > n - 1 || col > n - 1 ||
           maze[row][col] == 0 || maze[row][col] == -1) {
         return;
