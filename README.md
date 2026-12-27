@@ -49,6 +49,7 @@ SolvedProblems/
 | [0030-substring-with-concatenation-of-all-words](https://github.com/dev-ops-om/DSA/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0049-group-anagrams](https://github.com/dev-ops-om/DSA/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/dev-ops-om/DSA/tree/master/0076-minimum-window-substring) |
+| [0079-word-search](https://github.com/dev-ops-om/DSA/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/dev-ops-om/DSA/tree/master/0125-valid-palindrome) |
 | [0131-palindrome-partitioning](https://github.com/dev-ops-om/DSA/tree/master/0131-palindrome-partitioning) |
 | [0151-reverse-words-in-a-string](https://github.com/dev-ops-om/DSA/tree/master/0151-reverse-words-in-a-string) |
@@ -158,6 +159,7 @@ SolvedProblems/
 | [0051-n-queens](https://github.com/dev-ops-om/DSA/tree/master/0051-n-queens) |
 | [0073-set-matrix-zeroes](https://github.com/dev-ops-om/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0078-subsets](https://github.com/dev-ops-om/DSA/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/dev-ops-om/DSA/tree/master/0079-word-search) |
 | [0088-merge-sorted-array](https://github.com/dev-ops-om/DSA/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/dev-ops-om/DSA/tree/master/0090-subsets-ii) |
 | [0118-pascals-triangle](https://github.com/dev-ops-om/DSA/tree/master/0118-pascals-triangle) |
@@ -359,6 +361,7 @@ SolvedProblems/
 | [0037-sudoku-solver](https://github.com/dev-ops-om/DSA/tree/master/0037-sudoku-solver) |
 | [0048-rotate-image](https://github.com/dev-ops-om/DSA/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/dev-ops-om/DSA/tree/master/0073-set-matrix-zeroes) |
+| [0079-word-search](https://github.com/dev-ops-om/DSA/tree/master/0079-word-search) |
 | [2596-check-knight-tour-configuration](https://github.com/dev-ops-om/DSA/tree/master/2596-check-knight-tour-configuration) |
 ## Linked List
 |  |
@@ -379,6 +382,7 @@ SolvedProblems/
 | [0046-permutations](https://github.com/dev-ops-om/DSA/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/dev-ops-om/DSA/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/dev-ops-om/DSA/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/dev-ops-om/DSA/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/dev-ops-om/DSA/tree/master/0090-subsets-ii) |
 | [0131-palindrome-partitioning](https://github.com/dev-ops-om/DSA/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/dev-ops-om/DSA/tree/master/0216-combination-sum-iii) |
@@ -406,6 +410,7 @@ SolvedProblems/
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/dev-ops-om/DSA/tree/master/0079-word-search) |
 | [2596-check-knight-tour-configuration](https://github.com/dev-ops-om/DSA/tree/master/2596-check-knight-tour-configuration) |
 ## Breadth-First Search
 |  |
