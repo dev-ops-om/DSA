@@ -13,18 +13,18 @@ class Solution {
         return true;
     }
 
-void helper(vector<string>&partitions,  vector<vector<string>>&ans,int index,string &s){
+void helper(vector<string>&partitions,  vector<vector<string>>&ans,string s){
 
-    if(index==s.size()){
+    if(s.size()==0){
         ans.push_back(partitions);
         return;
     }
 
-for(int i=index;i<s.size();i++){
-string part=s.substr(index,i-index+1);
+for(int i=0;i<s.size();i++){
+string part=s.substr(0,i+1);
 if(isPalindrome(part)){
     partitions.push_back(part);
-    helper(partitions,ans,i+1,s);
+    helper(partitions,ans,s.substr(i+1));
     partitions.pop_back();
 }
 }
@@ -36,7 +36,7 @@ public:
         vector<vector<string>>ans;
     
 
-helper(partitions,ans,0,s);
+helper(partitions,ans,s);
 return ans;
        
     }
