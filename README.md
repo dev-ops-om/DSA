@@ -127,6 +127,7 @@ SolvedProblems/
 | [0013-roman-to-integer](https://github.com/dev-ops-om/DSA/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/dev-ops-om/DSA/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/dev-ops-om/DSA/tree/master/0050-powx-n) |
+| [0060-permutation-sequence](https://github.com/dev-ops-om/DSA/tree/master/0060-permutation-sequence) |
 | [0227-basic-calculator-ii](https://github.com/dev-ops-om/DSA/tree/master/0227-basic-calculator-ii) |
 | [0268-missing-number](https://github.com/dev-ops-om/DSA/tree/master/0268-missing-number) |
 | [0415-add-strings](https://github.com/dev-ops-om/DSA/tree/master/0415-add-strings) |
@@ -320,6 +321,7 @@ SolvedProblems/
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/dev-ops-om/DSA/tree/master/0050-powx-n) |
+| [0060-permutation-sequence](https://github.com/dev-ops-om/DSA/tree/master/0060-permutation-sequence) |
 | [0394-decode-string](https://github.com/dev-ops-om/DSA/tree/master/0394-decode-string) |
 | [0509-fibonacci-number](https://github.com/dev-ops-om/DSA/tree/master/0509-fibonacci-number) |
 | [1922-count-good-numbers](https://github.com/dev-ops-om/DSA/tree/master/1922-count-good-numbers) |
